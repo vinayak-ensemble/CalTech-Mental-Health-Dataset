@@ -114,13 +114,12 @@ configs:
 license: apache-2.0
 ---
 # Overview
-This dataset includes audio-based model scores, clinical mental health labels, and demographic metadata for the validation and test sets used in the development of https://huggingface.co/KintsugiHealth/dam. Demographic statistics covering the training set as well are included in this model card.
+This dataset includes audio-based model scores, clinical mental health labels, and demographic metadata for the validation and test sets used in the development of The CalTech Mental Health Program. Demographic statistics covering the training set as well are included in this model card.
 
 The model was trained and evaluated on a large-scale speech dataset collected from approximately 35,000 individuals via phone, tablet, or web app, which corresponds to ~863 hours of speech data. The data was collected by asking each subject to speak for about 1 minute to various non-mental-health related prompts, e.g. talking about a favorite hobby or sport.
 Ground-truth labels were derived from both clinician-administered and self-reported PHQ-9 and GAD-7 questionnaires, ensuring strong alignment with established clinical assessment standards.
-The data consists predominantly of American English speech. However, a broad range of accents is represented, providing robustness across diverse speaking styles.
 
-This data has been redacted for privacy purposes, so no personally identifiable information is included. In particular, the audio itself is excluded. In its place are model scores predicted by https://huggingface.co/KintsugiHealth/dam. Any audio streams containing less than the 30 seconds of speech needed to run this model have also been excluded from the dataset, but are included in the demographic statistics below.
+This data has been redacted for privacy purposes, so no personally identifiable information is included. In particular, the audio itself is excluded. Any audio streams containing less than the 30 seconds of speech needed to run this model have also been excluded from the dataset, but are included in the demographic statistics below.
 
 While it is not possible to verify these scores by running the model directly, since the input audio is redacted, the authors hope the scores, accompanying labels, demographic data are useful for threshold tuning and independent research questions.
 
@@ -159,6 +158,3 @@ While it is not possible to verify these scores by running the model directly, s
 | GAD-7 score - Mode                                     | 0           | 0            | 0           | 0           |
 | GAD-7 score - Range                                    | 0-21        | 0-21         | 0-21        | 0-21        |
 
-# Threshold tuning
-
-Illustrations of how to use this data to tune model thresholds are provided in the model card https://huggingface.co/KintsugiHealth/dam.
